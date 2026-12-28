@@ -260,7 +260,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Score: 0'
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1206,6 +1206,9 @@ MonoBehaviour:
   scoreText: {fileID: 757938564}
   gameOverPanel: {fileID: 1672187500}
   finalScoreText: {fileID: 403168084}
+  collectSound: {fileID: 8300000, guid: a7f66f1b6fefa3b47a645a540e643d9b, type: 3}
+  gameOverSound: {fileID: 8300000, guid: ede5aa6c2c279894888ba8406ab3ee97, type: 3}
+  gameLoopMusic: {fileID: 8300000, guid: 0d2fc9c03a672a944856a73ddd36f90a, type: 3}
 --- !u!4 &1373056772
 Transform:
   m_ObjectHideFlags: 0
